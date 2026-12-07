@@ -18,15 +18,18 @@ Aplicație web realizată pentru proba tehnică a departamentului de IT, unde ut
 Proiectul are două foldere principale (`backend` și `frontend`), care trebuie pornite în două terminale diferite.
 
 ```bash
+
 git clone [https://github.com/codbytami/workshop_it.git](https://github.com/codbytami/workshop_it.git)
 cd workshop_it
 
 //terminal 1
+
 cd backend
 npm install
 node server.js
 
 //terminal 2
+
 cd frontend
 npm install
 npm run dev
@@ -34,25 +37,20 @@ npm run dev
 Funcționalități principale
 
     Homepage & Navbar: Pagina principală cu logo-ul Vlog IT și ilustrațiile din Figma. Bara de sus își schimbă butoanele în funcție de starea utilizatorului (Search, Login, Register când nu ești logat vs. Search, Profil, Log out când ești conectat).
-
     Register & Login: Creare de cont cu verificarea parolelor, logare  și păstrarea sesiunii salvata.
-
     Protecția rutelor: Doar utilizatorii logați pot intra pe profil, pot posta sau pot șterge vloguri, iar un user normal își poate modifica/șterge doar propriile postări.
-
     Profil & My Vlogs: Pagină de profil cu datele contului și lista vlogurilor postate de utilizatorul respectiv.
-
     Adăugare Vlog: Formular în modal unde poți pune titlu, descriere, poți alege tag-uri existente sau poți crea unele noi.
-
     Like-uri cu morcovi (🥕): Sistem de like/unlike salvat în baza de date, care actualizează numărul de voturi imediat în pagină.
-
     Top Most Liked: Secțiune separată care afișează cele mai apreciate vloguri în ordinea numărului de like-uri.
-
     Căutare și filtrare după tag-uri : Poți căuta vloguri după titlu și le poți filtra selectând unul sau mai multe tag-uri în același timp, cu buton de resetare (Clear).
 
    // Cum am abordat proba
 
 Am început cu backend-ul și baza de date: am creat modelele în MongoDB (User, Vlog, Tag), am conectat serverul și am făcut rutele pentru conturi, vloguri și tag-uri. După ce m-am asigurat că API-ul funcționează, am trecut la frontend în React: am făcut paginile, am exportat imaginile din Figma și am legat fiecare pagină de rutele din backend, apoi backend ul si frontend ul au fost incarcate pe rand in git.
+
 Ce am învățat
+
     -cum sa folosesc tehnologii de back si front precum react,javascript,css,dar si mongodb si express
     -cum să transform un design din Figma într-o aplicație React împărțită pe componente și pagini
     -cum sa fac un frontend si un backend si sa le leg
