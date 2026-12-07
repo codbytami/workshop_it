@@ -17,7 +17,6 @@ Aplicație web realizată pentru proba tehnică a departamentului de IT, unde ut
 
 Proiectul are două foldere principale (`backend` și `frontend`), care trebuie pornite în două terminale diferite.
 
-### 1. Descarcă proiectul din GitHub
 ```bash
 git clone [https://github.com/codbytami/workshop_it.git](https://github.com/codbytami/workshop_it.git)
 cd workshop_it
