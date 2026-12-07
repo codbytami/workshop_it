@@ -1,10 +1,10 @@
-# Vlog IT 🎥🥕
+# Vlog IT 
 
 Aplicație web realizată pentru proba tehnică a departamentului de IT, unde utilizatorii își pot face cont, pot posta propriile vloguri și pot da like-uri (morcovi) la postările altora.
 
 ---
 
-## 🛠️ Ce tehnologii am folosit
+##  Ce tehnologii am folosit
 
 * **Frontend:** React (Vite) și CSS custom (realizat după design-ul din Figma)
 * **Backend:** Node.js, Express, JWT (pentru autentificare),  și `multer` (pentru încărcat fișiere video și poze)
@@ -13,7 +13,7 @@ Aplicație web realizată pentru proba tehnică a departamentului de IT, unde ut
 
 ---
 
-## 🚀 Cum se descarcă și se rulează aplicația
+##  Cum se descarcă și se rulează aplicația
 
 Proiectul are două foldere principale (`backend` și `frontend`), care trebuie pornite în două terminale diferite.
 
